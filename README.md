@@ -23,3 +23,13 @@ This project identifies a song from a short audio clip using FFT-based peak dete
 - NumPy
 - Librosa
 
+## 🎧 Audio Data
+
+Due to copyright restrictions, audio files are not included in this repository.
+
+To test the system:
+1. Add a few short audio clips (5–15 seconds) to the data folder
+2. Rename them as:
+   - `song1.mp3`
+   - `song2.mp3`
+3. Update `main.py` if needed to match your filenames
